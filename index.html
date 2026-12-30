@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FieldLab4CC — Coming Soon</title>
+  <meta name="description" content="Real-world testing, spec comparisons, and long-term reviews for cars, e-bikes, and garage projects." />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #171a23;
+      --border: #262b38;
+      --text: #e6e9f0;
+      --muted: #9aa4b2;
+      --accent: #7c8cff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .pill {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(124, 140, 255, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(124, 140, 255, 0.3);
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    p.lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .pipeline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+
+    .stage {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid;
+    }
+
+    .stage.research { color: #93c5fd; border-color: rgba(59, 130, 246, 0.4); background: rgba(59, 130, 246, 0.1); }
+    .stage.study { color: #fcd34d; border-color: rgba(245, 158, 11, 0.4); background: rgba(245, 158, 11, 0.1); }
+    .stage.review { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.4); background: rgba(16, 185, 129, 0.1); }
+
+    .arrow { color: var(--muted); font-size: 0.9rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .hub {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+    }
+
+    .hub h2 {
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+
+    .hub p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand">
+      <span class="brand-name">FieldLab4CC</span>
+      <span class="pill">Coming Soon</span>
+    </div>
+
+    <h1>Real-world testing, spec comparisons, and long-term reviews.</h1>
+    <p class="lead">
+      A personal lab notebook for cars, e-bikes, and garage projects—pairing transparent
+      AI-assisted research with measured, on-the-road verification.
+    </p>
+
+    <div class="pipeline" aria-label="Publishing workflow">
+      <span class="stage research">1. Research</span>
+      <span class="arrow">→</span>
+      <span class="stage study">2. Study</span>
+      <span class="arrow">→</span>
+      <span class="stage review">3. Review</span>
+    </div>
+
+    <section class="grid">
+      <div class="hub">
+        <h2>Cars — 2018 Mazda 3</h2>
+        <p>Fitment notes (~0.75&Prime; drop), exhaust shortlists, and long-term spark plug reviews.</p>
+      </div>
+      <div class="hub">
+        <h2>E-Bikes — Aventon Level 4 ADV</h2>
+        <p>Tire pressure vs. assist mode modeling and real-world range logs (60 mi baseline).</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>fieldlab4cc.com</span>
+      <span>Built with Astro + Starlight &bull; Launching soon</span>
+    </footer>
+  </main>
+</body>
+</html>
+```[cite: 3]
+
+<ElicitationsGroup message="If you hit a snag committing the file or setting up the next step:">
+  <Elicitation label="No Create new file" query="I don't see the Create new file option in my GitHub repo. What should I check?"/>
+  <Elicitation label="Paste truncated HTML" query="The GitHub editor cut off or rejected part of my index.html paste. How do I fix it?"/>
+  <Elicitation label="Domain outside Cloudflare" query="My fieldlab4cc.com domain isn't in Cloudflare DNS yet. How do I connect it?"/>
+</ElicitationsGroup>
+
+<FollowUp label="Want me to walk through connecting fieldlab4cc to Cloudflare Pages next?" query="Yes, walk me through connecting my fieldlab4cc GitHub repo to Cloudflare Pages and attaching fieldlab4cc.com."/>
