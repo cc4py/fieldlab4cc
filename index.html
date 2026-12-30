@@ -6,13 +6,12 @@
   <title>FieldLab4CC — Coming Soon</title>
   <meta name="description" content="Real-world testing, spec comparisons, and long-term reviews for car stuff, bike stuff, and garage projects." />
 
-  <!--Add canonical & Open Graph tags-->
   <link rel="canonical" href="https://fieldlab4cc.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://fieldlab4cc.com/" />
   <meta property="og:title" content="FieldLab4CC — Coming Soon" />
   <meta property="og:description" content="Real-world testing, spec comparisons, and long-term reviews for car stuff, bike stuff, and garage projects." />
-  
+
   <style>
     :root {
       --bg: #0f1117;
@@ -45,6 +44,11 @@
       border-radius: 14px;
       padding: 2.5rem;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .hub-nav {
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
     }
 
     .brand {
@@ -145,18 +149,18 @@
       color: var(--accent);
       text-decoration: none;
     }
-    
+
     a:hover {
       text-decoration: underline;
     }
-    
   </style>
 </head>
 <body>
   <main class="card">
-    <nav aria-label="Hubs" style="margin-bottom: 1rem; font-size: 0.9rem;">
+    <nav class="hub-nav" aria-label="Hubs">
       <a href="/bike-stuff/">Bike Stuff</a> · <a href="/car-stuff/">Car Stuff</a>
     </nav>
+
     <div class="brand">
       <span class="brand-name">FieldLab4CC</span>
       <span class="pill">Coming Soon</span>
@@ -189,16 +193,8 @@
 
     <footer class="footer">
       <span>fieldlab4cc.com</span>
-      <span>Built with Astro + Starlight &bull; Launching soon</span>
+      <span>Static lab notes &bull; Launching soon</span>
     </footer>
   </main>
 </body>
 </html>
-
-<ElicitationsGroup message="If you hit a snag committing the file or setting up the next step:">
-  <Elicitation label="No Create new file" query="I don't see the Create new file option in my GitHub repo. What should I check?"/>
-  <Elicitation label="Paste truncated HTML" query="The GitHub editor cut off or rejected part of my index.html paste. How do I fix it?"/>
-  <Elicitation label="Domain outside Cloudflare" query="My fieldlab4cc.com domain isn't in Cloudflare DNS yet. How do I connect it?"/>
-</ElicitationsGroup>
-
-<FollowUp label="Want me to walk through connecting fieldlab4cc to Cloudflare Pages next?" query="Yes, walk me through connecting my fieldlab4cc GitHub repo to Cloudflare Pages and attaching fieldlab4cc.com."/>
