@@ -1,1 +1,23 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://fieldlab4cc.com/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fieldlab4cc.com/bike-stuff/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fieldlab4cc.com/bike-stuff/projects/tires.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fieldlab4cc.com/car-stuff/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fieldlab4cc.com/car-stuff/projects/spark-plugs.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+</urlset>
