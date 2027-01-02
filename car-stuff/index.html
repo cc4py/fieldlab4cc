@@ -3,22 +3,110 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Car Stuff — 2018 Mazda 3 | FieldLab4CC</title>
-  <meta name="description" content="Build sheet, fitment notes, and long-term part reviews for a 2018 Mazda 3." />
+  <title>Car Stuff — 2018 Mazda 3 Hub | FieldLab4CC</title>
+  <meta name="description" content="Real-world testing, fitment notes, spark plug reviews, and NVH measurements for a 2018 Mazda 3." />
   <link rel="canonical" href="https://fieldlab4cc.com/car-stuff/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://fieldlab4cc.com/car-stuff/" />
-  <meta property="og:title" content="Car Stuff — 2018 Mazda 3 | FieldLab4CC" />
-  <meta property="og:description" content="Build sheet, fitment notes, and long-term part reviews for a 2018 Mazda 3." />
+  <meta property="og:title" content="Car Stuff — 2018 Mazda 3 Hub | FieldLab4CC" />
+  <meta property="og:description" content="Real-world testing, fitment notes, spark plug reviews, and NVH measurements for a 2018 Mazda 3." />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #171a23;
+      --border: #262b38;
+      --text: #e6e9f0;
+      --muted: #9aa4b2;
+      --accent: #7c8cff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 2rem;
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.25rem;
+    }
+
+    .nav {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+      color: var(--muted);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.15rem);
+      line-height: 1.2;
+      margin-bottom: 0.65rem;
+    }
+
+    .lead { color: var(--muted); margin-bottom: 1.5rem; }
+
+    h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .projects {
+      list-style: none;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .project-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .project-title { font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem; }
+    .project-meta { font-size: 0.88rem; color: var(--muted); }
+  </style>
 </head>
 <body>
-  <nav><a href="/">Home</a> · <a href="/bike-stuff/">Bike Stuff</a></nav>
-  <main>
+  <main class="wrap">
+    <nav class="nav" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span>&middot;</span>
+      <a href="/bike-stuff/">Bike Stuff</a>
+      <span>&middot;</span>
+      <span>Car Stuff</span>
+    </nav>
+
     <h1>Car Stuff — 2018 Mazda 3</h1>
-    <p>Baseline setup: lowered ~0.75 in, running Ruthenium HX spark plugs[cite: 5, 9].</p>
+    <p class="lead">Baseline platform: 2018 Mazda 3 on 17&times;8&quot; wheels (~0.75&quot; lowered), logging measured mods and test runs.</p>
+
     <h2>Projects</h2>
-    <ul>
-      <li><a href="/car-stuff/projects/spark-plugs.html">Ruthenium HX Spark Plugs</a></li>
+    <ul class="projects">
+      <li class="project-card">
+        <div class="project-title"><a href="/car-stuff/projects/tire-swap-nvh.html">Tire Swap NVH Methodology &amp; Baseline</a></div>
+        <div class="project-meta">Stage: Study / Baseline &middot; Continental PureContact LS baseline vs. TrueContact Tour 54 (pending).</div>
+      </li>
+      <li class="project-card">
+        <div class="project-title"><a href="/car-stuff/projects/spark-plugs.html">Ruthenium HX Spark Plugs</a></div>
+        <div class="project-meta">Stage: Review &middot; Long-term impressions and maintenance notes.</div>
+      </li>
     </ul>
   </main>
 </body>
